@@ -1,0 +1,11 @@
+Password manager
+Vault:
+  Ability to provide path using command line
+  Prompt to create one if not provided
+  Vault should have name and a master password
+Password record:
+  Consists of service name(can be null), username and password
+  Available actions: add, delete, fetch password into clipboard
+??
+Profit
+
